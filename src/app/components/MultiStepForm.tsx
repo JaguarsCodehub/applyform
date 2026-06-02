@@ -106,7 +106,7 @@ export default function MultiStepForm() {
   };
 
   return (
-    <div className="w-full bg-white rounded-2xl shadow-xl border border-gray-100 p-6 md:p-10 transition-all duration-300">
+    <div className="w-full bg-white/95 backdrop-blur-md rounded-2xl shadow-[0_25px_60px_-15px_rgba(0,0,0,0.55)] border border-white/60 ring-8 ring-white/10 p-6 md:p-10 transition-all duration-300">
       {step !== "success" && (
         <>
           <div className="mb-6">

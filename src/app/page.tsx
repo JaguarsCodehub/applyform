@@ -4,36 +4,19 @@ import MultiStepForm from "./components/MultiStepForm";
 export default function Home() {
   return (
     <div className="min-h-screen bg-gray-50 flex flex-col font-sans">
-      {/* Top Section: Hero + Form Split Screen */}
-      <div className="flex flex-col lg:flex-row flex-1 w-full min-h-screen">
-        {/* Left Side: Hero Image Background with Overlay Branding */}
-        <div 
-          className="lg:w-[40%] bg-[#cfdb00] bg-[url('/hero.jpg')] bg-cover bg-center min-h-[350px] lg:min-h-screen relative flex flex-col justify-between p-8 lg:p-12 text-white"
-        >
-          {/* Transparent dark overlay for better text contrast if needed */}
-          <div className="absolute inset-0 bg-black/10 mix-blend-multiply pointer-events-none rounded-b-2xl lg:rounded-none"></div>
+      {/* Top Section: Full Hero Background with Centered elevated Form */}
+      <div 
+        className="relative flex-1 w-full min-h-screen bg-[#cfdb00] bg-[url('/hero.jpg')] bg-cover bg-center flex items-center justify-center py-16 px-4 sm:px-6 lg:px-8"
+      >
+        {/* Soft dark overlay to help the form card stand out */}
+        <div className="absolute inset-0 bg-black/35 pointer-events-none"></div>
 
-          {/* Logo & Header content overlay (optional if not baked into the image) */}
-          <div className="relative z-10 flex flex-col h-full justify-between">
-            {/* Top Logo Area */}
-            <div>
-              {/* Optional: Add text logo fallback if not in image */}
-            </div>
-
-            {/* Bottom Bullet Points overlay if needed */}
-            <div className="mt-auto">
-              {/* Optional: Overlay features if not in image */}
-            </div>
-          </div>
-        </div>
-
-        {/* Right Side: Form Area */}
-        <div className="lg:w-[60%] flex items-center justify-center p-4 sm:p-8 lg:p-16 bg-white lg:bg-gray-50">
-          <div className="w-full max-w-2xl">
-            <MultiStepForm />
-          </div>
+        {/* Elevated Form Container */}
+        <div className="relative z-10 w-full max-w-2xl">
+          <MultiStepForm />
         </div>
       </div>
+
 
       {/* Feature Icons Section */}
       <div className="bg-white py-16 px-4 border-t border-gray-100">
